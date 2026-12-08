@@ -17,7 +17,7 @@ jobs:
 
       - name: Gem cache
         id: cache-bundle
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: vendor/bundle
           key: bundle-ruby-3.3.14-${{ hashFiles('**/Gemfile.lock') }}
